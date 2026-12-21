@@ -1,0 +1,8 @@
+{
+  "version": "2.0",
+  "build": 1,
+  "page": "https://gitee.com/tangzhanyuan/3106/releases/tag/v3.2.12",
+  "ipa": "https://gitee.com/tangzhanyuan/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+  "notes": "ATH IOS / EXTERNAL official release manifest.",
+  "published": "2026-11-27"
+}
